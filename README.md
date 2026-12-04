@@ -51,6 +51,14 @@ I enjoy turning security concepts into practical tools and learning projects, wi
 - Cybersecurity Job Simulation - Deloitte / Forage
 - Cybersecurity for Everyone - University of Maryland / Coursera
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahilbagde6/sahilbagde6/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahilbagde6/sahilbagde6/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/sahilbagde6/sahilbagde6/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Contact
 
 Interested in an entry-level SOC or security operations role? [Email me](mailto:sahilbagde6@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/sahil-bagde-4a1647216/).
