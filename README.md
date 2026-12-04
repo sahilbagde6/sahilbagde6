@@ -1,6 +1,10 @@
 <h1 align="center">Sahil Bagde</h1>
 
 <p align="center">
+  <img src="./assets/profile-banner.svg" alt="Cybersecurity banner featuring SOC operations, incident response, and digital forensics" width="100%" />
+</p>
+
+<p align="center">
   <strong>Cybersecurity | SOC Operations | Incident Response</strong><br />
   Nagpur, India | Open to SOC Analyst L1 and security operations opportunities
 </p>
