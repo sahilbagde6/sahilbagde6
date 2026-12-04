@@ -1,21 +1,26 @@
 <h1 align="center">Sahil Bagde</h1>
 
 <p align="center">
-  <strong>Cybersecurity | SOC Operations | Incident Response</strong><br />
-  Nagpur, India · Open to SOC Analyst L1 and security operations opportunities
+  <img src="./assets/profile-banner.svg" alt="Cybersecurity banner featuring SOC operations, incident response, and digital forensics" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:sahilbagde6@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/sahil-bagde-4a1647216/">LinkedIn</a> ·
-  <a href="https://github.com/sahilbagde6">Portfolio & Projects</a>
+  <strong>Cybersecurity | SOC Operations | Incident Response</strong><br />
+  Nagpur, India | Open to SOC Analyst L1 and security operations opportunities
+</p>
+
+<p align="center">
+  <a href="mailto:sahilbagde6@gmail.com">Email</a> |
+  <a href="https://www.linkedin.com/in/sahil-bagde-4a1647216/">LinkedIn</a> |
+  <a href="https://sahilbagde.vercel.app/">Portfolio</a> |
+  <a href="https://github.com/sahilbagde6">GitHub</a>
 </p>
 
 ---
 
 ## About
 
-I’m a cybersecurity practitioner focused on security operations, incident response, and digital investigations. During cybercrime investigation internships with Cyber Cells in Nagpur and Amroha, I’ve reviewed phishing, social-engineering, and online-fraud complaints; identified and correlated indicators of compromise (IOCs); and documented findings for investigation. I’ve also worked on forensic-intelligence workflows involving role-based access, evidence hashing, and case-report generation.
+I'm a cybersecurity practitioner focused on security operations, incident response, and digital investigations. During cybercrime investigation internships with Cyber Cells in Nagpur and Amroha, I've reviewed phishing, social-engineering, and online-fraud complaints; identified and correlated indicators of compromise (IOCs); and documented findings for investigation. I've also worked on forensic-intelligence workflows involving role-based access, evidence hashing, and case-report generation.
 
 I enjoy turning security concepts into practical tools and learning projects, with an emphasis on clear evidence handling, useful detections, and responsible testing.
 
@@ -38,15 +43,15 @@ I enjoy turning security concepts into practical tools and learning projects, wi
 
 ## Tools and technologies
 
-**Security:** Splunk · Wireshark · Nmap · Burp Suite · Kali Linux  
-**Development:** Python · Flask · FastAPI · React · SQL · Git  
+**Security:** Splunk | Wireshark | Nmap | Burp Suite | Kali Linux  
+**Development:** Python | Flask | FastAPI | React | SQL | Git  
 **Systems:** Linux
 
 ## Certifications
 
-- Introduction to Cybersecurity — Cisco Networking Academy
-- Cybersecurity Job Simulation — Deloitte / Forage
-- Cybersecurity for Everyone — University of Maryland / Coursera
+- Introduction to Cybersecurity - Cisco Networking Academy
+- Cybersecurity Job Simulation - Deloitte / Forage
+- Cybersecurity for Everyone - University of Maryland / Coursera
 
 ## Contact
 
@@ -54,5 +59,4 @@ Interested in an entry-level SOC or security operations role? [Email me](mailto:
 
 ---
 
-<p align="center"><sub>All security projects are for learning and authorized use. Please review each project’s documentation before running it.</sub></p>
-
+<p align="center"><sub>All security projects are for learning and authorized use. Please review each project's documentation before running it.</sub></p>
